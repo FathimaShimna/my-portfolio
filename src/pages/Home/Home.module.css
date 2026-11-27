@@ -1,0 +1,256 @@
+
+.home {
+  min-height: 88vh;
+  padding: 80px 10%;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+.home::before {
+  content: '';
+  position: absolute;
+  top: 10%;
+  left: -150px;
+  width: 350px;
+  height: 350px;
+  background: rgba(124, 58, 237, 0.12);
+  filter: blur(100px);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.homeContent {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  margin-bottom: 30px;
+  background: rgba(139, 92, 246, 0.1);
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  border-radius: 30px;
+  color: #c4b5fd;
+  font-size: 12px;
+}
+
+.availability span {
+  width: 8px;
+  height: 8px;
+  background: #a78bfa;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #a78bfa;
+}
+
+.greeting {
+  color: #a78bfa;
+  font-size: 14px;
+  letter-spacing: 5px;
+  margin-bottom: 15px;
+}
+
+.title {
+  color: #ffffff;
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 15px;
+}
+
+.title span {
+  background: linear-gradient(90deg, #a78bfa, #e9d5ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  color: #c4b5fd;
+  font-size: clamp(23px, 3vw, 36px);
+  margin-bottom: 25px;
+}
+
+.description {
+  color: #aaa8bd;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 600px;
+  margin-bottom: 35px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-block;
+  padding: 15px 25px;
+  border: 1px solid #8b5cf6;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.primaryButton {
+  background: linear-gradient(135deg, #7c3aed, #a78bfa);
+  color: #ffffff;
+}
+
+.secondaryButton {
+  background: rgba(139, 92, 246, 0.08);
+  color: #c4b5fd;
+}
+
+.primaryButton:hover,
+.secondaryButton:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(139, 92, 246, 0.25);
+}
+
+.quickInfo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 45px;
+  margin-top: 55px;
+}
+
+.quickInfo h3 {
+  color: #c4b5fd;
+  font-size: 23px;
+  margin-bottom: 7px;
+}
+
+.quickInfo p {
+  color: #77758c;
+  font-size: 13px;
+}
+
+.homeVisual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 430px;
+}
+
+.imageGlow {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  background: rgba(124, 58, 237, 0.25);
+  filter: blur(90px);
+  border-radius: 50%;
+}
+
+.imageFrame {
+  position: relative;
+  z-index: 1;
+  width: 310px;
+  height: 390px;
+  padding: 12px;
+  border: 1px solid rgba(167, 139, 250, 0.5);
+  border-radius: 25px;
+  background: linear-gradient(
+    135deg,
+    rgba(124, 58, 237, 0.3),
+    rgba(196, 181, 253, 0.05)
+  );
+  box-shadow: 0 20px 60px rgba(139, 92, 246, 0.18);
+  transform: rotate(3deg);
+  transition: 0.4s ease;
+}
+
+.imageFrame:hover {
+  transform: rotate(0deg) translateY(-5px);
+}
+
+.profileImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 17px;
+  display: block;
+}
+
+.floatingCard {
+  position: absolute;
+  z-index: 2;
+  bottom: 35px;
+  left: -15px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 16px 20px;
+  background: rgba(30, 27, 50, 0.95);
+  border: 1px solid rgba(167, 139, 250, 0.3);
+  border-radius: 12px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.floatingCard > span {
+  color: #c4b5fd;
+  font-size: 25px;
+}
+
+.floatingCard h3 {
+  color: #ffffff;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.floatingCard p {
+  color: #aaa8bd;
+  font-size: 11px;
+}
+
+@media (max-width: 1000px) {
+  .home {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .homeVisual {
+    min-height: 400px;
+  }
+
+  .floatingCard {
+    left: 10%;
+  }
+}
+
+@media (max-width: 600px) {
+  .home {
+    padding: 65px 7%;
+  }
+
+  .homeVisual {
+    min-height: 350px;
+  }
+
+  .imageFrame {
+    width: 250px;
+    height: 310px;
+  }
+
+  .quickInfo {
+    gap: 25px;
+  }
+
+  .floatingCard {
+    left: 0;
+    bottom: 10px;
+  }
+}
