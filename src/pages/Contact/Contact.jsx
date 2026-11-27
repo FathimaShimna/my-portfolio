@@ -11,7 +11,7 @@ function Contact() {
     const subject = form.subject.value;
     const message = form.message.value;
 
-    const mailtoLink = `mailto:?subject=${encodeURIComponent(
+    const mailtoLink = `mailto:fathimashimna8804@gmail.com?subject=${encodeURIComponent(
       subject
     )}&body=${encodeURIComponent(
       `Name: ${name}\nEmail: ${email}\n\n${message}`
@@ -52,7 +52,41 @@ function Contact() {
             <span>✉</span>
             <div>
               <h3>Email</h3>
-              <a href="mailto:">Send me an email</a>
+              <a href="mailto:fathimashimna8804@gmail.com">
+                fathimashimna8804@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div className={styles.infoCard}>
+            <span>☎</span>
+            <div>
+              <h3>Phone</h3>
+              <a href="tel:+918592961006">
+                +91 8592961006
+              </a>
+            </div>
+          </div>
+
+          <div className={styles.infoCard}>
+            <span>⌖</span>
+            <div>
+              <h3>Location</h3>
+              <p>Bengaluru, India</p>
+            </div>
+          </div>
+
+          <div className={styles.infoCard}>
+            <span>in</span>
+            <div>
+              <h3>LinkedIn</h3>
+              <a
+                href="https://www.linkedin.com/in/fathima-shimna-345217385/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Visit my LinkedIn ↗
+              </a>
             </div>
           </div>
 
@@ -66,20 +100,6 @@ function Contact() {
                 rel="noreferrer"
               >
                 Visit my GitHub ↗
-              </a>
-            </div>
-          </div>
-
-          <div className={styles.infoCard}>
-            <span>in</span>
-            <div>
-              <h3>LinkedIn</h3>
-              <a
-                href="https://www.linkedin.com/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Connect with me ↗
               </a>
             </div>
           </div>
